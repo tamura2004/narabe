@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/mituhirotamura/project/claude/pcgen/**)",
+      "Bash(cat next.config.*)",
+      "Bash(cat tsconfig.json)",
+      "Bash(npm install *)"
+    ]
+  }
+}
